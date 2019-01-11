@@ -19,3 +19,6 @@ Nach diesen Schritten geht es darum, Messfehler in den Daten zu finden. Hiervon 
 
 [wie mit Messfehlern umgegangen wird, hier einfügen]
 
+# 4. Analyse
+
+[Isabelle, bitte mehr hier dazu schreiben]
