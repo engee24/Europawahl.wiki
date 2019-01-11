@@ -21,4 +21,6 @@ Nach diesen Schritten geht es darum, Messfehler in den Daten zu finden. Hiervon 
 
 # 4. Analyse
 
+Der erste Schritt, um die Analyse durchführen zu können ist, absolute Zahlen in Prozentzahlen umzuwandeln. Hierfür wurden custom functions erstellt
+
 [Isabelle, bitte mehr hier dazu schreiben]
