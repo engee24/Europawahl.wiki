@@ -1,5 +1,9 @@
 # Quellen der Datensätze
 
+Die meisten Datensätze wurden vom 
+[Gemeinsamen Statistikportal der statistischen Ämter der Länder] (https://www.statistikportal.de)
+ heruntergeladen. Datensätze können dort mit Anmeldung personalisiert heruntergeladen werden.
+
 Datensätze, die als Basis der Analyse verwendet wurden:
 
 * gemeinde:
