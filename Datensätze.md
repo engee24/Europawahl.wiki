@@ -3,7 +3,7 @@
 Datensätze, die als Basis der Analyse verwendet wurden:
 
 * gemeinde:
-    * Allgemein: gemeinde.csv enthält allgemeine Kennzahlen über die Gemeinden Deutschlands. Da auch höhere Verwaltungsebenen enthalten sind, werden diese im Laufe der Bearbeitung der Daten gelöscht. Kreisfreie Städte bleiben, da sie die niedrigste verwaltungsebene darstellen, mit der Großstädte repräsentiert werden können.
+    * Allgemein: gemeinde.csv enthält allgemeine Kennzahlen über die Gemeinden Deutschlands. Da auch höhere Verwaltungsebenen enthalten sind, werden diese im Laufe der Bearbeitung der Daten gelöscht. Kreisfreie Städte bleiben, da sie die niedrigste Verwaltungsebene darstellen, mit der Großstädte repräsentiert werden können.
     * Variablen:
         * Land, RB, RS:Kreis, VB, Gem: Diese vier Variablen stellen die Bestandteile des Regionalschlüssels dar. Sie wurden kombiniert und in einen einheitlichen Schlüssel umgewandelt, anhand dessen die Daten gemerged werden konnten.
         * name: Name der Gemeinde/Stadt.
