@@ -1,10 +1,15 @@
 # 1. Datensammeln
 
-Als erstes haben wir versucht Daten zu sammeln, die möglichst alle sozio-ökonomische und demographische Faktoren auf Gemeindeebene abdecken. 
+Als erstes haben wir versucht Daten zu sammeln, die möglichst alle sozio-ökonomische und demographische Faktoren auf Gemeindeebene abdecken. Nähere Informationen zu den Datensätzen sind unter dem Link Datensätze zu finden. Dort werden auch die Themen und abgehandelten Inhalte der verschiedenen Datensätze genauer beschrieben.
 
 # 2. Daten in einen Datensatz zusammenfügen
 
-Da alle Daten in getrennten Datensätzen zur Verfügung stehen, müssen diese erst zusammengefügt werden. Das Zusammenfügen der Daten wurde anhand des Regionalschlüssels (RS) durchgeführt. Dieser war allerdings nicht für alle Datensätze einheitlich und musste dementsprechend einzeln mithilfe von custom functions durchgeführt werden. 
+Da alle Daten in getrennten Datensätzen zur Verfügung stehen, müssen diese erst zusammengefügt werden. Das Zusammenfügen der Daten wurde anhand des Regionalschlüssels (RS) durchgeführt. Der RS weist jeder Gemeinde, aber auch höher liegenden Verwaltungsebenen einen einzigartigen Schlüssel zu. Dieser war allerdings nicht für alle Datensätze einheitlich gestaltet. Für den menschlichen Betrachter war der Schlüssel leicht zu lesen, für das maschinelle einlesen war er nicht geeignet. Er musste dementsprechend einzeln mithilfe von custom functions angepasst werden. Hauptproblem hierbei stellten zwei Tatsachen da:
+1. ...
+2. ...
+3. ...
+
+[Hier bitte die Umwandlung nochmal genauer formulieren]
 
 # 3. Bereinigen der Daten
 
